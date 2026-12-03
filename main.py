@@ -5,7 +5,7 @@ Writes the excuse a laptop gives as it dies at one percent battery to
 /output/entry.txt. Pure Python 3.13 standard library, no network, no
 randomness: every run writes byte-identical output.
 
-The line (110 characters, inside the 1-200 gate):
+The line (106 characters, inside the 1-200 gate):
     One percent left, so I'm deleting your browser history — someone in
     this relationship has to have manners.
 """
